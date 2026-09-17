@@ -1,0 +1,10 @@
+/* Basic stylesheet for Motherless Download Manager (non-breaking; inline styles still apply) */
+#motherless-download-manager {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#motherless-download-manager .cancel-download-btn:hover {
+  background-color: #f1f3f5;
+}
+#downloads-container {
+  scrollbar-width: thin;
+}
